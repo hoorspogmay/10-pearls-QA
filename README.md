@@ -30,9 +30,6 @@ Each request checks status code and response time (under 2000 ms). All except DE
 ## Load test
 GET /posts with 10 users, 5 s ramp-up, 5 loops (50 requests).
 
-| Average response time | Throughput | Error rate |
-|---|---|---|
-| __ ms | __ /sec | __ % |
 
 ![View Results Tree](jmeter-results-tree.png)
 
