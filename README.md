@@ -25,7 +25,7 @@ Each request checks status code and response time (under 2000 ms). All except DE
 
 **Result:** 14 of 14 tests passed, 0 errors, average response time 621 ms.
 
-![Postman results](screenshots/postman-results.png)
+![Postman results](postman-results.png)
 
 ## Load test
 GET /posts with 10 users, 5 s ramp-up, 5 loops (50 requests).
@@ -34,8 +34,7 @@ GET /posts with 10 users, 5 s ramp-up, 5 loops (50 requests).
 |---|---|---|
 | __ ms | __ /sec | __ % |
 
-![View Results Tree](screenshots/jmeter-results-tree.png)
+![View Results Tree](jmeter-results-tree.png)
 
-![Summary Report](screenshots/jmeter-summary-report.png)
 
 JSONPlaceholder simulates writes, so POST, PUT and DELETE don't change any data.
